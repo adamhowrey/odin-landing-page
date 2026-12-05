@@ -6,3 +6,31 @@ body {
     min-height: 100vh;
 }
 
+.header-hero-container {
+    background-color: #1F2937;
+    padding: 16px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    max-width: 800px;
+    color: #F9FAF8;
+    margin: 0 auto;
+    font-size: 24px;
+    align-items: center;
+}
+
+.header ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 16px;
+    font-size: 18px;
+}
+
+.header a {
+    color: #E5E7EB;
+    text-decoration: none;
+}
