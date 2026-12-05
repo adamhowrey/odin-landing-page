@@ -9,6 +9,7 @@ body {
 .header-hero-container {
     background-color: #1F2937;
     padding: 16px;
+    min-height: 25vh;
 }
 
 .header {
@@ -33,4 +34,22 @@ body {
 .header a {
     color: #E5E7EB;
     text-decoration: none;
+}
+
+.hero-main {
+    display: flex;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.main-text {
+    max-width: 400px;
+    color: #F9FAF8;
+    font-size: 48px;
+    font-weight: 900;
+}
+
+.secondary-text {
+    max-width: 400px;
+    color: #E5E7EB;
 }
