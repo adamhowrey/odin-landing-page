@@ -53,3 +53,12 @@ body {
     max-width: 400px;
     color: #E5E7EB;
 }
+
+.img-placeholder {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #6d747e;
+    color: #E5E7EB;
+    width: 400px;
+}
