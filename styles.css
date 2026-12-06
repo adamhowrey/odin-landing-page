@@ -98,7 +98,9 @@ button {
     display: flex;
     justify-content: center;
     gap: 32px;
+    margin-bottom: 96px;
 }
+
 .img-card {
     border: solid 5px #3882F6;
     border-radius: 12px;
