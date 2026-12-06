@@ -20,7 +20,6 @@ body {
     margin: 0 auto 100px auto;
     font-size: 24px;
     font-weight: 900;
-    align-items: center;
 }
 
 .header ul {
@@ -80,6 +79,12 @@ button {
     height: 225px;
 }
 
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
 .content-headline {
     display: flex;
     justify-content: center;
@@ -110,11 +115,12 @@ button {
 
 .quote {
     background-color: #E5E7EB;
-    height: 25vh;
+    min-height: 25vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
+    min-width: 100vw;
 }
 
 .quote-text {
@@ -125,10 +131,43 @@ button {
     font-style: italic;
     margin: 0;
 }
+
 .quote-source {
     font-size: 24px;
     font-weight: 900;
     width: 750px;
     text-align: right;
 
+}
+
+.call-to-action {
+    min-width: 1000px;
+    min-height: 150px;
+    background-color: #3882F6;
+    margin: 96px 0;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.actions {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.action-heading {
+    font-size: 24px;
+    font-weight: 900;
+    color: #F9FAF8;
+}
+
+.action-subheading {
+    color: #E5E7EB;
+}
+
+.action-button {
+    border: white 2px solid;
+    border-radius: 6px;
 }
