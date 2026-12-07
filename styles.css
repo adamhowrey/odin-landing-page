@@ -131,7 +131,7 @@ button {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    min-width: 100vw;
+    width: 100%;
 }
 
 .quote-text {
@@ -152,7 +152,8 @@ button {
 }
 
 .call-to-action {
-    min-width: 1000px;
+    max-width: 1000px;
+    width: 90%;
     min-height: 150px;
     background-color: #3882F6;
     margin: 96px 0;
