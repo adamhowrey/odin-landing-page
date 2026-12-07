@@ -11,7 +11,7 @@ body {
 
 .header-hero-container {
     background-color: #1F2937;
-    padding: 16px;
+    padding: 24px;
     min-height: 25vh;
 }
 
@@ -20,7 +20,7 @@ body {
     justify-content: space-between;
     max-width: 1000px;
     color: #F9FAF8;
-    margin: 0 auto 100px auto;
+    margin: 0 auto 120px auto;
     font-size: 24px;
     font-weight: 900;
 }
@@ -43,12 +43,13 @@ body {
 .hero-main {
     display: flex;
     justify-content: space-between;
+    align-items: center;
     max-width: 1000px;
     margin: 0 auto;
 }
 
 .main-text {
-    max-width: 450px;
+    max-width: 500px;
     color: #F9FAF8;
     font-size: 48px;
     font-weight: 900;
@@ -56,7 +57,7 @@ body {
 
 .secondary-text {
     font-size: 18px;
-    max-width: 400px;
+    max-width: 450px;
     color: #E5E7EB;
 }
 
@@ -67,10 +68,11 @@ button {
     background-color: #3882F6;
     border: none;
     font-weight: bold;
+    font-size: 18px;
 }
 
 .hero-button {
-    margin-top: 8px;
+    margin-top: 16px;
 }
 
 .img-placeholder {
@@ -79,12 +81,14 @@ button {
     align-items: center;
     background-color: #6d747e;
     color: #E5E7EB;
-    width: 550px;
-    height: 225px;
+    font-size: 18px;
+    width: 500px;
+    height: 240px;
 }
 
 .content {
     display: flex;
+    flex: 1;
     flex-direction: column;
     align-items: center;
 }
@@ -95,21 +99,22 @@ button {
     font-size: 36px;
     color: #1F2937;
     font-weight: 900;
-    margin: 40px 0;
+    margin: 48px 0;
 }
 
 .cards {
     display: flex;
     justify-content: center;
-    gap: 32px;
-    margin-bottom: 96px;
+    gap: 40px;
+    margin-bottom: 120px;
 }
 
 .img-card {
     border: solid 5px #3882F6;
-    border-radius: 12px;
-    height: 175px;
-    width: 175px;
+    border-radius: 16px;
+    height: 160px;
+    width: 160px;
+    margin-bottom: 8px;
 }
 
 .img-subtext {
@@ -121,7 +126,7 @@ button {
 
 .quote {
     background-color: #E5E7EB;
-    min-height: 20vh;
+    min-height: 22vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
